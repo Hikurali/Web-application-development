@@ -4,7 +4,7 @@ $encounting = 20;
 $step = 2;
 $min_value = -20;
 $max_value = 80;
-$type = 'C';
+$type = 'E';
 
 if (isset($_GET['type'])) {
     $get_type = strtoupper(trim((string) $_GET['type']));
