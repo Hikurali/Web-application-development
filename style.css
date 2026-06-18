@@ -1,0 +1,135 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #dfe8ef;
+    color: #222;
+}
+
+.page {
+    width: 760px;
+    margin: 30px auto;
+}
+
+.form-block,
+.result {
+    background: #fff;
+    border: 1px solid #aeb9c2;
+    padding: 24px;
+}
+
+h1 {
+    margin-top: 0;
+    font-size: 26px;
+}
+
+.form-row {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 12px;
+}
+
+.form-row label:first-child {
+    width: 170px;
+    padding-top: 7px;
+}
+
+input[type="text"],
+select,
+textarea {
+    width: 330px;
+    box-sizing: border-box;
+    border: 1px solid #808890;
+    padding: 7px;
+    font-size: 15px;
+}
+
+textarea {
+    height: 90px;
+    resize: vertical;
+}
+
+.checkbox-row {
+    align-items: center;
+}
+
+.check-label {
+    width: 330px;
+    padding-top: 0;
+}
+
+.check-label input {
+    margin-right: 8px;
+}
+
+#mail-block {
+    display: none;
+}
+
+button,
+.back-button {
+    display: inline-block;
+    border: 1px solid #1f5f9e;
+    background: #2f7ec7;
+    color: #fff;
+    padding: 9px 18px;
+    font-size: 15px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+button:hover,
+.back-button:hover {
+    background: #1f5f9e;
+}
+
+.result p {
+    line-height: 1.45;
+}
+
+.good {
+    color: #187a32;
+}
+
+.bad {
+    color: #b00020;
+}
+
+.mail-info {
+    border-top: 1px solid #d0d0d0;
+    margin-top: 18px;
+    padding-top: 14px;
+}
+
+.print-page {
+    background: #fff;
+}
+
+.print-page .page {
+    width: auto;
+    margin: 0;
+}
+
+.print-page .result {
+    border: 0;
+    padding: 10px;
+}
+
+@media print {
+    body {
+        background: #fff;
+    }
+
+    .page {
+        width: auto;
+        margin: 0;
+    }
+
+    .result {
+        border: 0;
+        padding: 0;
+    }
+
+    .back-button {
+        display: none;
+    }
+}
