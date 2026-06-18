@@ -1,0 +1,158 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #222;
+    background: #eef2f5;
+}
+
+.page {
+    width: 90%;
+    max-width: 760px;
+    margin: 35px auto;
+    background: #ffffff;
+    border: 1px solid #d6dde3;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.header {
+    padding: 24px 28px;
+    color: #ffffff;
+    background: #2f5d7c;
+}
+
+.lab {
+    margin: 0 0 8px;
+    font-size: 14px;
+}
+
+h1,
+h2 {
+    margin: 0;
+}
+
+h1 {
+    font-size: 28px;
+}
+
+h2 {
+    margin-bottom: 14px;
+    font-size: 20px;
+}
+
+.main,
+.footer {
+    padding: 24px 28px;
+}
+
+.main {
+    border-bottom: 1px solid #d6dde3;
+}
+
+.message {
+    margin-bottom: 18px;
+    padding: 12px 14px;
+    border-radius: 5px;
+    line-height: 1.5;
+}
+
+.good {
+    color: #174b2a;
+    background: #dff3e5;
+    border: 1px solid #abd7b8;
+}
+
+.bad {
+    color: #751d1d;
+    background: #f8dddd;
+    border: 1px solid #dda9a9;
+}
+
+.calc-form {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 7px 12px;
+    align-items: end;
+}
+
+.calc-form label {
+    display: block;
+    grid-column: 1 / -1;
+    width: 100%;
+    font-weight: bold;
+}
+
+.calc-form input[type="text"] {
+    width: 100%;
+    flex: 1;
+    min-width: 0;
+    height: 42px;
+    padding: 0 12px;
+    font-size: 16px;
+    border: 1px solid #aeb8c1;
+    border-radius: 5px;
+}
+
+.calc-form button {
+    height: 42px;
+    padding: 0 18px;
+    color: #ffffff;
+    font-size: 16px;
+    cursor: pointer;
+    background: #c06b35;
+    border: 0;
+    border-radius: 5px;
+}
+
+.calc-form button:hover {
+    background: #a85c2f;
+}
+
+.footer {
+    background: #fafafa;
+}
+
+.empty {
+    margin: 0;
+    color: #777;
+}
+
+.history {
+    margin: 0;
+    padding-left: 22px;
+}
+
+.history li {
+    margin-bottom: 8px;
+    line-height: 1.45;
+}
+
+@media (max-width: 620px) {
+    .page {
+        width: 94%;
+        margin-top: 18px;
+    }
+
+    .header,
+    .main,
+    .footer {
+        padding: 20px;
+    }
+
+    .calc-form {
+        grid-template-columns: 1fr;
+    }
+
+    .calc-form input[type="text"],
+    .calc-form button {
+        width: 100%;
+    }
+
+    .calc-form button {
+        margin-top: 5px;
+    }
+}
